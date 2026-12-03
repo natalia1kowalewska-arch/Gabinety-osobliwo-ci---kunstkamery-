@@ -1,0 +1,8 @@
+{
+  "name": "Gabinety Osobliwości i Narodziny Muzeów",
+  "description": "Interaktywny przewodnik muzeologiczny od prehistorycznych zbiorów i renesansowych kunstkamer po narodziny nowoczesnego muzeum publicznego.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
